@@ -34,7 +34,7 @@ Souscripteur Marine – Réassurance | Tunis Re
 🛠️ Stack technique détaillée
 
 🔹 Data Engineering & Analyse
-- Python : pandas, numpy, matplotlib, seaborn (bases), scikit-learn (initiation)  
+- Python 
 - Statistiques appliquées à l’assurance et à la réassurance  
 - Analyse de sinistralité et modélisation des risques  
 - Nettoyage, préparation et structuration des données
@@ -46,20 +46,19 @@ Souscripteur Marine – Réassurance | Tunis Re
 - Approche data-driven pour la prise de décision
 
 🔹 Bases de données
-- SQL : requêtes complexes, jointures, agrégations  
+- SQL 
 - Modélisation de bases de données  
 - Exploitation des données pour analyses et reporting
 
 🔹 Développement
 - Angular (front-end)  
 - Développement d’applications orientées data  
-- Intégration front-end / back-end (notions)  
+- Intégration front-end
 - Conception d’interfaces pour outils décisionnels
 
 🔹 Cloud & Infrastructure
 - Machines virtuelles (VM)  
 - Notions de Cloud Computing  
-- Déploiement d’applications et de solutions analytiques  
 - Environnements de travail virtualisés
 
 ---
@@ -69,8 +68,6 @@ Souscripteur Marine – Réassurance | Tunis Re
 - 📈 Modèles de tarification marine basés sur la data  
 - 📊 Études statistiques de la sinistralité transport  
 - ⚙️ Outils d’aide à la décision pour la souscription  
-- 🤖 Projets IA & Big Data appliqués à l’assurance  
-- ☁️ Déploiement de solutions sur machines virtuelles
 
 ---
 
