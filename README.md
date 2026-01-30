@@ -65,9 +65,15 @@ Souscripteur Marine – Réassurance | Tunis Re
 
 📂 Projets & Travaux
 
-- 📈 Modèles de tarification marine basés sur la data  
-- 📊 Études statistiques de la sinistralité transport  
-- ⚙️ Outils d’aide à la décision pour la souscription  
+Projet 1 : Predict-Ship-Value 🚢
+
+- Description : Modèle de ML pour l'estimation de la valeur de navires. Dataset créé sur mesure.
+- Technos : Python, Scikit-Learn, Pandas.
+
+Projet 2 : Marine-Dashboard-Streamlit 📊
+
+- Description : Interface interactive pour visualiser les risques maritimes en temps réel.
+- Technos : Streamlit, Plotly, API.  
 
 ---
 
